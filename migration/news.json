@@ -1,7 +1,84 @@
 {
-  "builtAt": "2026-12-04T05:47:16.833Z",
+  "builtAt": "2026-12-05T14:04:06.367Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "e3bdb201fc1d243b",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Ascienden a 433 los inmigrantes rescatados de ocho cayucos en aguas próximas a Canarias en las últimas horas",
+      "url": "https://www.europapress.es/islas-canarias/noticia-ascienden-433-inmigrantes-rescatados-ocho-cayucos-aguas-proximas-canarias-ultimas-horas-20261205125139.html",
+      "publishedAt": "2026-12-05T11:51:39.000Z",
+      "readAt": "2026-12-05T14:04:06.367Z",
+      "kind": "news"
+    },
+    {
+      "id": "a87cacb47a85ce35",
+      "route": "central-med",
+      "outlet": "Rai News",
+      "lang": "it",
+      "headline": "Sbarco di 40 migranti a Lampedusa, un uomo muore in ospedale",
+      "url": "https://www.rainews.it/articoli/2026/12/sbarco-di-40-migranti-a-lampedusa-un-uomo-muore-in-ospedale-55435860-a352-4ef5-9def-adc81c6886fe.html",
+      "publishedAt": "2026-12-05T08:27:00.000Z",
+      "readAt": "2026-12-05T14:04:06.367Z",
+      "kind": "news"
+    },
+    {
+      "id": "1b022c6c6b07ae01",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Salvamento auxilia a 380 migrantes en siete embarcaciones en El Hierro y Lanzarote",
+      "url": "https://www.canarias7.es/politica/salvamento-auxilia-380-migrantes-siete-embarcaciones-hierro-20261205084729-nt.html",
+      "publishedAt": "2026-12-05T07:47:29.000Z",
+      "readAt": "2026-12-05T14:04:06.367Z",
+      "kind": "news"
+    },
+    {
+      "id": "320d953c42aabd66",
+      "route": "western-med",
+      "outlet": "Euronews",
+      "lang": "en",
+      "headline": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing",
+      "url": "https://www.euronews.com/2026/12/04/spanish-police-identify-62-moroccan-spies-in-ceuta-a-day-before-mass-migrant-crossing",
+      "publishedAt": "2026-12-04T21:51:14.000Z",
+      "readAt": "2026-12-05T14:04:06.367Z",
+      "kind": "news"
+    },
+    {
+      "id": "7a1d90451d844e41",
+      "route": "channel",
+      "outlet": "BBC News",
+      "lang": "en",
+      "headline": "First man found guilty of endangering others in small boat",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7j42kr58o",
+      "publishedAt": "2026-12-04T17:10:45.000Z",
+      "readAt": "2026-12-05T14:04:06.367Z",
+      "kind": "news"
+    },
+    {
+      "id": "7b52cfd9f09cc40b",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Detienen al patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
+      "url": "https://www.europapress.es/islas-canarias/noticia-detienen-patron-patera-traslado-marruecos-lanzarote-52-inmigrantes-20261204154952.html",
+      "publishedAt": "2026-12-04T14:49:52.000Z",
+      "readAt": "2026-12-05T14:04:06.367Z",
+      "kind": "news"
+    },
+    {
+      "id": "323ff6cc8dc9b23c",
+      "route": "eastern-med",
+      "outlet": "Euronews",
+      "lang": "en",
+      "headline": "Cyprus seeks to join EU 'core group' for migrant return centres outside EU",
+      "url": "https://www.euronews.com/2026/12/04/cyprus-seeks-to-join-eu-core-group-for-migrant-return-centres-outside-eu",
+      "publishedAt": "2026-12-04T14:48:17.000Z",
+      "readAt": "2026-12-05T14:04:06.367Z",
+      "kind": "news"
+    },
     {
       "id": "92f7af50b9150aa7",
       "route": "atlantic",
@@ -991,50 +1068,6 @@
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
-    },
-    {
-      "id": "196854cc0961d612",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Government submits legislative amendments on the financial threshold for family reunification to the Parliament",
-      "url": "https://intermin.fi/-/perheenyhdistamisen-toimeentuloedellytyksen-euromaarista-saadettaisiin-jatkossa-asetuksella-toimeentuloedellytykseen-luvassa-korotuksia?languageId=en_US",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "5b4bff1056571b03",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Government submits legislative amendments to the Parliament on detention and refusal of entry",
-      "url": "https://intermin.fi/-/sailoonottoon-ja-paasyn-epaamiseen-liittyvia-muutoksia-ulkomaalaislakiin?languageId=en_US",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "cabecbc09a7591e0",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "European Commission publishes the Asylum and Migration Report and proposes 2027 solidarity pool",
-      "url": "https://home-affairs.ec.europa.eu/news/commission-launches-second-annual-migration-management-cycle-2026-11-05_en",
-      "publishedAt": "2026-11-05T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "b0fd2fb5f4c957c3",
-      "route": "eastern-med",
-      "outlet": "Greek Reporter",
-      "lang": "en",
-      "headline": "Greece Records 862 Migrant Arrivals in a Single Day",
-      "url": "https://greekreporter.com/2026/11/04/greece-migrant-arrivals-crete-increase-one-day/",
-      "publishedAt": "2026-11-04T12:32:50.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "news"
     }
   ],
   "skippedByWordRule": 0,
