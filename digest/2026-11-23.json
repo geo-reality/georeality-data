@@ -1,0 +1,123 @@
+{
+ "week": "2026-11-23",
+ "to": "2026-11-29",
+ "builtAt": "2026-12-06T12:16:29.384Z",
+ "advice": [
+  {
+   "kind": "level",
+   "items": [
+    {
+     "iso2": "ET",
+     "at": "2026-11-23T15:19:06Z",
+     "note": "FCDO now advises against all but essential travel to East Borena and Arsi in Oromia Region. FCDO continues to advise against all travel and all but essential travel to other parts of Ethiopia (‘Warnings and insurance’ and ‘Regional risks’ pages).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
+    }
+   ]
+  },
+  {
+   "kind": "security",
+   "items": [
+    {
+     "iso2": "PL",
+     "at": "2026-11-27T16:40:32Z",
+     "note": "Updated information on risks from terrorism (see ‘Safety and security’ page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/poland"
+    },
+    {
+     "iso2": "CO",
+     "at": "2026-11-23T10:55:23Z",
+     "note": "Removal of information about the the temporary deployment of security forces in the city of Cucuta (‘Warnings and Insurance’ page).",
+     "ended": true,
+     "url": "https://www.gov.uk/foreign-travel-advice/colombia"
+    }
+   ]
+  },
+  {
+   "kind": "health",
+   "items": [
+    {
+     "iso2": "MW",
+     "at": "2026-11-26T10:49:53Z",
+     "note": "Removal of polio as a vaccine requirement when entering Malawi ('Entry requirements' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/malawi"
+    },
+    {
+     "iso2": "MW",
+     "at": "2026-11-25T11:22:56Z",
+     "note": "New information about Ebola screening (‘Entry requirements’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/malawi"
+    }
+   ]
+  },
+  {
+   "kind": "unrest",
+   "items": [
+    {
+     "iso2": "MU",
+     "at": "2026-11-26T16:39:27Z",
+     "note": "Updated information about local demonstrations ('Safety and security' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/mauritius"
+    },
+    {
+     "iso2": "PE",
+     "at": "2026-11-26T10:26:20Z",
+     "note": "Removal of information about Pope Leo XIV’s visit to Peru.",
+     "ended": true,
+     "url": "https://www.gov.uk/foreign-travel-advice/peru"
+    },
+    {
+     "iso2": "RS",
+     "at": "2026-11-25T15:24:11Z",
+     "note": "Removal of information about Serbian parliamentary elections ('Warnings and insurance’ page).",
+     "ended": true,
+     "url": "https://www.gov.uk/foreign-travel-advice/serbia"
+    },
+    {
+     "iso2": "KM",
+     "at": "2026-11-25T10:50:56Z",
+     "note": "Updated information about political situation, religion and sea travel (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/comoros"
+    }
+   ]
+  },
+  {
+   "kind": "entry",
+   "items": [
+    {
+     "iso2": "MX",
+     "at": "2026-11-24T10:36:16Z",
+     "note": "Updated information about travelling with children (‘Entry requirements’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/mexico"
+    }
+   ]
+  }
+ ],
+ "hazards": [],
+ "entryAhead": [
+  {
+   "iso2": "BY",
+   "date": "2026-12-31",
+   "text": "The Belarusian authorities have announced that until 31 December 2026 all British nationals (except those entering on a diplomatic or official passport) can enter Belarus for up to 30 days without a visa, limited to a total of 90 days per calendar year.",
+   "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements"
+  },
+  {
+   "iso2": "CN",
+   "date": "2026-12-31",
+   "text": "Until 31 December 2026, you can enter China visa free for stays of up to 30 days for business, tourism, family or friend visits or transit.",
+   "url": "https://www.gov.uk/foreign-travel-advice/china/entry-requirements"
+  },
+  {
+   "iso2": "MN",
+   "date": "2026-12-31",
+   "text": "You can visit Mongolia for tourism purposes for up to 30 days without a visa until 31 December 2026.",
+   "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements"
+  }
+ ]
+}

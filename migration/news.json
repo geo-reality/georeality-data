@@ -1,7 +1,29 @@
 {
-  "builtAt": "2026-12-05T14:04:06.367Z",
+  "builtAt": "2026-12-06T12:16:21.664Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "c1194c3b322bc4f1",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Rescatan cinco cayucos con 507 inmigrantes en aguas de El Hierro y continúa la búsqueda de 7 desaparec",
+      "url": "https://www.europapress.es/islas-canarias/noticia-rescatan-cuatro-cayucos-507-inmigrantes-aguas-hierro-continua-busqueda-desaparecidos-20261206103111.html",
+      "publishedAt": "2026-12-06T09:31:11.000Z",
+      "readAt": "2026-12-06T12:16:21.664Z",
+      "kind": "news"
+    },
+    {
+      "id": "f219a753ddc52416",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "El drama migratorio no cesa: rescatan a 523 migrantes en Canarias en nueve embarcaciones y buscan a siete desaparecidos",
+      "url": "https://www.canarias7.es/politica/drama-migratorio-cesa-rescatan-523-migrantes-canarias-20261205195928-nt.html",
+      "publishedAt": "2026-12-06T08:16:08.000Z",
+      "readAt": "2026-12-06T12:16:21.664Z",
+      "kind": "news"
+    },
     {
       "id": "e3bdb201fc1d243b",
       "route": "atlantic",
@@ -1044,28 +1066,6 @@
       "headline": "Finnish Immigration Service resumes processing of asylum applications submitted by beneficiaries of temporary protection",
       "url": "https://migri.fi/-/tietoa-tilapaisen-suojelun-asiakkaiden-turvapaikkahakemuksista?languageId=en_US",
       "publishedAt": "2026-11-09T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "5958b2c2dc1623eb",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "UDI closes three reception centres",
-      "url": "https://www.udi.no/aktuelt/udi-legger-ned-3-mottak/",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "78e26c24777d307e",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Ministry of the Interior reiterates opposition to solidarity measures under the EU Pact on Migration and Asylum",
-      "url": "https://www.minv.sk/?tlacove-spravy-6&sprava=ministerstvo-vnutra-sr-odmieta-povinne-relokacie-aj-priame-platby-v-ramci-migracneho-paktu",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
     }
