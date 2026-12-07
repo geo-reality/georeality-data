@@ -1,0 +1,608 @@
+{
+ "week": "2026-11-30",
+ "to": "2026-12-06",
+ "builtAt": "2026-12-07T16:44:20.494Z",
+ "advice": [
+  {
+   "kind": "level",
+   "items": [
+    {
+     "iso2": "ET",
+     "at": "2026-11-30T14:39:48Z",
+     "note": "FCDO now advises against all travel to within 10km of the border with Kenya, including Moyale town, and advises against all but essential travel to all of Borena. FCDO continues to advise against all travel and all but essential travel to other parts of Ethiopia (‘Warnings and insurance’ and ‘Regional risks’ pages).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
+    }
+   ]
+  },
+  {
+   "kind": "security",
+   "items": [
+    {
+     "iso2": "GT",
+     "at": "2026-12-06T00:34:01Z",
+     "note": "Armed attacks in Guatemala City; risk of further attacks in popular tourist areas (Warnings and insurance)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/guatemala"
+    },
+    {
+     "iso2": "AU",
+     "at": "2026-12-04T16:55:12Z",
+     "note": "Updated information about heightened police presence at events commemorating Chanukah and the one-year anniversary of the Bondi terror attack (‘Warnings and insurance’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/australia"
+    },
+    {
+     "iso2": "LB",
+     "at": "2026-12-04T16:05:04Z",
+     "note": "New information about demonstrations in Lebanon and updated information about regional tensions ('Warnings and insurance' page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/lebanon"
+    },
+    {
+     "iso2": "CN",
+     "at": "2026-12-02T12:39:29Z",
+     "note": "Updated information about visa requirements, including the extension of the visa free policy for entry to China up until the end of 2028 ('Entry requirements' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/china"
+    },
+    {
+     "iso2": "UA",
+     "at": "2026-12-01T11:39:32Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+    },
+    {
+     "iso2": "CH",
+     "at": "2026-12-01T11:39:03Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/switzerland"
+    },
+    {
+     "iso2": "FR",
+     "at": "2026-12-01T11:38:59Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/france"
+    },
+    {
+     "iso2": "SE",
+     "at": "2026-12-01T11:38:31Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/sweden"
+    },
+    {
+     "iso2": "ES",
+     "at": "2026-12-01T11:37:46Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/spain"
+    },
+    {
+     "iso2": "SI",
+     "at": "2026-12-01T11:36:18Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/slovenia"
+    },
+    {
+     "iso2": "DE",
+     "at": "2026-12-01T11:36:06Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/germany"
+    },
+    {
+     "iso2": "FI",
+     "at": "2026-12-01T11:35:47Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/finland"
+    },
+    {
+     "iso2": "SK",
+     "at": "2026-12-01T11:35:46Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/slovakia"
+    },
+    {
+     "iso2": "EE",
+     "at": "2026-12-01T11:35:27Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/estonia"
+    },
+    {
+     "iso2": "RS",
+     "at": "2026-12-01T11:35:18Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/serbia"
+    },
+    {
+     "iso2": "DK",
+     "at": "2026-12-01T11:35:09Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/denmark"
+    },
+    {
+     "iso2": "SM",
+     "at": "2026-12-01T11:34:50Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/san-marino"
+    },
+    {
+     "iso2": "CZ",
+     "at": "2026-12-01T11:34:48Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/czechia"
+    },
+    {
+     "iso2": "CY",
+     "at": "2026-12-01T11:34:27Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/cyprus"
+    },
+    {
+     "iso2": "RU",
+     "at": "2026-12-01T11:34:15Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/russia"
+    },
+    {
+     "iso2": "HR",
+     "at": "2026-12-01T11:34:08Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/croatia"
+    },
+    {
+     "iso2": "MK",
+     "at": "2026-12-01T11:33:57Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia"
+    },
+    {
+     "iso2": "NL",
+     "at": "2026-12-01T11:33:53Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/netherlands"
+    },
+    {
+     "iso2": "ME",
+     "at": "2026-12-01T11:33:49Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/montenegro"
+    },
+    {
+     "iso2": "BG",
+     "at": "2026-12-01T11:33:46Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/bulgaria"
+    },
+    {
+     "iso2": "MC",
+     "at": "2026-12-01T11:33:46Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/monaco"
+    },
+    {
+     "iso2": "MD",
+     "at": "2026-12-01T11:33:41Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/moldova"
+    },
+    {
+     "iso2": "RO",
+     "at": "2026-12-01T11:33:41Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/romania"
+    },
+    {
+     "iso2": "MT",
+     "at": "2026-12-01T11:33:36Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/malta"
+    },
+    {
+     "iso2": "LU",
+     "at": "2026-12-01T11:33:32Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/luxembourg"
+    },
+    {
+     "iso2": "LT",
+     "at": "2026-12-01T11:33:29Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/lithuania"
+    },
+    {
+     "iso2": "LV",
+     "at": "2026-12-01T11:33:26Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/latvia"
+    },
+    {
+     "iso2": "BA",
+     "at": "2026-12-01T11:33:24Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina"
+    },
+    {
+     "iso2": "IT",
+     "at": "2026-12-01T11:33:18Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/italy"
+    },
+    {
+     "iso2": "PT",
+     "at": "2026-12-01T11:33:16Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/portugal"
+    },
+    {
+     "iso2": "IE",
+     "at": "2026-12-01T11:33:15Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/ireland"
+    },
+    {
+     "iso2": "IS",
+     "at": "2026-12-01T11:33:11Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/iceland"
+    },
+    {
+     "iso2": "HU",
+     "at": "2026-12-01T11:33:06Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/hungary"
+    },
+    {
+     "iso2": "BE",
+     "at": "2026-12-01T11:33:04Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/belgium"
+    },
+    {
+     "iso2": "GR",
+     "at": "2026-12-01T11:33:03Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/greece"
+    },
+    {
+     "iso2": "BY",
+     "at": "2026-12-01T11:32:40Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/belarus"
+    },
+    {
+     "iso2": "PL",
+     "at": "2026-12-01T11:32:21Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/poland"
+    },
+    {
+     "iso2": "AT",
+     "at": "2026-12-01T11:32:20Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/austria"
+    },
+    {
+     "iso2": "AD",
+     "at": "2026-12-01T11:32:02Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/andorra"
+    },
+    {
+     "iso2": "AL",
+     "at": "2026-12-01T11:31:44Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/albania"
+    },
+    {
+     "iso2": "NO",
+     "at": "2026-12-01T11:31:33Z",
+     "note": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/norway"
+    }
+   ]
+  },
+  {
+   "kind": "health",
+   "items": [
+    {
+     "iso2": "EG",
+     "at": "2026-12-04T14:25:02Z",
+     "note": "New information about recent cases of illness affecting British nationals returning from Egypt ('Health' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/egypt"
+    }
+   ]
+  },
+  {
+   "kind": "weather",
+   "items": [
+    {
+     "iso2": "CL",
+     "at": "2026-12-03T16:09:44Z",
+     "note": "Updated information about El Niño weather alert (See 'Extreme weather and natural disasters' on the 'Safety and security' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/chile"
+    },
+    {
+     "iso2": "PG",
+     "at": "2026-12-02T16:41:01Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
+    },
+    {
+     "iso2": "FJ",
+     "at": "2026-12-02T16:39:58Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/fiji"
+    },
+    {
+     "iso2": "SB",
+     "at": "2026-12-02T16:38:56Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands"
+    },
+    {
+     "iso2": "VU",
+     "at": "2026-12-02T16:37:41Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/vanuatu"
+    },
+    {
+     "iso2": "TO",
+     "at": "2026-12-02T16:36:59Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/tonga"
+    },
+    {
+     "iso2": "MH",
+     "at": "2026-12-02T16:35:02Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands"
+    },
+    {
+     "iso2": "FM",
+     "at": "2026-12-02T16:19:54Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/federated-states-of-micronesia"
+    },
+    {
+     "iso2": "WS",
+     "at": "2026-12-02T16:17:28Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/samoa"
+    },
+    {
+     "iso2": "PW",
+     "at": "2026-12-02T16:17:18Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/palau"
+    },
+    {
+     "iso2": "KI",
+     "at": "2026-12-02T16:17:10Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/kiribati"
+    },
+    {
+     "iso2": "TV",
+     "at": "2026-12-02T16:17:01Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/tuvalu"
+    },
+    {
+     "iso2": "NR",
+     "at": "2026-12-02T16:16:51Z",
+     "note": "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/naoero"
+    },
+    {
+     "iso2": "CL",
+     "at": "2026-11-30T11:41:06Z",
+     "note": "Addition of information about El Niño weather alert (‘Warnings and insurance’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/chile"
+    }
+   ]
+  },
+  {
+   "kind": "unrest",
+   "items": [
+    {
+     "iso2": "CF",
+     "at": "2026-12-03T12:05:31Z",
+     "note": "New information about the UK’s Returning Workers Scheme and updated information on political situation ('Safety and security' and 'Health' pages).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic"
+    },
+    {
+     "iso2": "ID",
+     "at": "2026-12-03T05:55:56Z",
+     "note": "Reports of protests and travel disruption in the Papua region (Warnings and insurance)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/indonesia"
+    },
+    {
+     "iso2": "BO",
+     "at": "2026-12-02T12:12:16Z",
+     "note": "Addition of information about an ongoing public transport strike ('Warnings and insurance’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/bolivia"
+    },
+    {
+     "iso2": "BZ",
+     "at": "2026-12-02T11:42:26Z",
+     "note": "Removal of information following the end of a 30-day State of Emergency, as announced by the Government of Belize ('Warnings and insurance' page).",
+     "ended": true,
+     "url": "https://www.gov.uk/foreign-travel-advice/belize"
+    },
+    {
+     "iso2": "GM",
+     "at": "2026-12-02T11:26:03Z",
+     "note": "Updated information about upcoming presidential elections (‘Warnings and insurance’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
+    }
+   ]
+  },
+  {
+   "kind": "entry",
+   "items": [
+    {
+     "iso2": "RU",
+     "at": "2026-11-30T16:14:50Z",
+     "note": "Updated information about land border crossings ('Safety and security' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/russia"
+    },
+    {
+     "iso2": "EE",
+     "at": "2026-11-30T13:52:36Z",
+     "note": "New information about the closure of Estonia’s border with Russia and updated information about drone incidents (‘Entry requirements’ and ‘Safety and security’ pages).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/estonia"
+    },
+    {
+     "iso2": "JP",
+     "at": "2026-11-30T10:37:52Z",
+     "note": "Updated information about pre-registering for immigration clearance and customs declaration (see ‘Visa requirements’ on 'Entry requirements’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/japan"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "items": [
+    {
+     "iso2": "UA",
+     "at": "2026-12-03T12:07:16Z",
+     "note": "New information about restrictions on publishing information about damage to critical infrastructure (See 'Russian invasion of Ukraine' on the 'Warnings and insurance' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+    },
+    {
+     "iso2": "TT",
+     "at": "2026-12-02T15:35:41Z",
+     "note": "Updated information about LGBT+ travellers (‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago"
+    },
+    {
+     "iso2": "FI",
+     "at": "2026-12-02T11:08:12Z",
+     "note": "New information about drone activity and emergency alerts in Finland (see ‘Drone activity’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/finland"
+    },
+    {
+     "iso2": "LT",
+     "at": "2026-12-02T10:53:11Z",
+     "note": "New information about drone activity and emergency alerts in Lithuania (see ‘Drone activity’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/lithuania"
+    },
+    {
+     "iso2": "LV",
+     "at": "2026-12-02T10:42:36Z",
+     "note": "New information about drone activity and emergency alerts in Latvia (see ‘Drone activity’ on the ‘Safety and security’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/latvia"
+    },
+    {
+     "iso2": "IL",
+     "at": "2026-12-01T11:49:27Z",
+     "note": "Updated information about location of recent violent incidents (‘Regional risks’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/israel"
+    },
+    {
+     "iso2": "IL",
+     "at": "2026-11-30T14:37:39Z",
+     "note": "Updated information about location of recent violent incidents (‘Regional risks’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/israel"
+    }
+   ]
+  }
+ ],
+ "hazards": [],
+ "entryAhead": [
+  {
+   "iso2": "BY",
+   "date": "2026-12-31",
+   "text": "The Belarusian authorities have announced that until 31 December 2026 all British nationals (except those entering on a diplomatic or official passport) can enter Belarus for up to 30 days without a visa, limited to a total of 90 days per calendar year.",
+   "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements"
+  },
+  {
+   "iso2": "CN",
+   "date": "2026-12-31",
+   "text": "Until 31 December 2026, you can enter China visa free for stays of up to 30 days for business, tourism, family or friend visits or transit.",
+   "url": "https://www.gov.uk/foreign-travel-advice/china/entry-requirements"
+  },
+  {
+   "iso2": "MN",
+   "date": "2026-12-31",
+   "text": "You can visit Mongolia for tourism purposes for up to 30 days without a visa until 31 December 2026.",
+   "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements"
+  },
+  {
+   "iso2": "UA",
+   "date": "2027-01-30",
+   "text": "Ukraine has confirmed that this policy will continue to apply to British citizens until 30 January 2027.",
+   "url": "https://www.gov.uk/foreign-travel-advice/ukraine/entry-requirements"
+  }
+ ]
+}

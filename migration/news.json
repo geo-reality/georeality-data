@@ -1,7 +1,62 @@
 {
-  "builtAt": "2026-12-06T14:14:52.937Z",
+  "builtAt": "2026-12-07T16:44:11.513Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "a660073f06c86802",
+      "route": "channel",
+      "outlet": "BBC News",
+      "lang": "en",
+      "headline": "Almost 1,250 cross in small boats since Friday",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d74vqje7wo",
+      "publishedAt": "2026-12-07T15:17:48.000Z",
+      "readAt": "2026-12-07T16:44:11.513Z",
+      "kind": "news"
+    },
+    {
+      "id": "1660648def35c687",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Reanudan la búsqueda de los cuatro desaparecidos que se tiraron al mar desde un cayuco al ver Gran Canaria",
+      "url": "https://www.canarias7.es/politica/reinician-busqueda-cuatro-desaparecidos-tiraron-mar-cayuco-20261207091423-nt.html",
+      "publishedAt": "2026-12-07T11:51:29.000Z",
+      "readAt": "2026-12-07T16:44:11.513Z",
+      "kind": "news"
+    },
+    {
+      "id": "9c5b781a51a84776",
+      "route": "eu-policy",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "European officials conduct raids and arrests against suspected major Channel crossing syndicate",
+      "url": "https://www.infomigrants.net/en/post/75130/european-officials-conduct-raids-and-arrests-against-suspected-major-channel-crossing-syndicate",
+      "publishedAt": "2026-12-07T09:50:03.000Z",
+      "readAt": "2026-12-07T16:44:11.513Z",
+      "kind": "news"
+    },
+    {
+      "id": "a2cf1df6f317df0d",
+      "route": "central-med",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Tunisia: At least 23 people dead after migrant boat capsizes",
+      "url": "https://www.infomigrants.net/en/post/75129/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes",
+      "publishedAt": "2026-12-07T07:39:12.000Z",
+      "readAt": "2026-12-07T16:44:11.513Z",
+      "kind": "news"
+    },
+    {
+      "id": "6a9a2b1f79cfafc7",
+      "route": "eastern-med",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Crete: Protests as more and more refugees arrive from Libya",
+      "url": "https://www.infomigrants.net/en/post/75128/crete-protests-as-more-and-more-refugees-arrive-from-libya",
+      "publishedAt": "2026-12-07T06:58:37.000Z",
+      "readAt": "2026-12-07T16:44:11.513Z",
+      "kind": "news"
+    },
     {
       "id": "c1194c3b322bc4f1",
       "route": "atlantic",
