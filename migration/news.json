@@ -1,7 +1,84 @@
 {
-  "builtAt": "2026-12-07T16:44:11.513Z",
+  "builtAt": "2026-12-08T16:20:24.733Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "70c4134460a11bb2",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Cinco migrantes mueren en un cayuco que partió de Gambia rumbo a Canarias",
+      "url": "https://www.canarias7.es/politica/cinco-migrantes-mueren-cayuco-partio-gambia-rumbo-20261208153333-nt.html",
+      "publishedAt": "2026-12-08T14:33:34.000Z",
+      "readAt": "2026-12-08T16:20:24.733Z",
+      "kind": "news"
+    },
+    {
+      "id": "a4ce68b153010ccb",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "The Gambia: When migrants go missing in the Atlantic, the false hope of families feeds a business",
+      "url": "https://www.infomigrants.net/en/post/75091/the-gambia-when-migrants-go-missing-in-the-atlantic-the-false-hope-of-families-feeds-a-business",
+      "publishedAt": "2026-12-08T10:51:18.000Z",
+      "readAt": "2026-12-08T16:20:24.733Z",
+      "kind": "news"
+    },
+    {
+      "id": "3f7aeba0f917268a",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Suspenden el dispositivo de búsqueda para localizar a los cuatro migrantes que se tiraron al mar al avistar Gran Canaria desde un cayuco",
+      "url": "https://www.canarias7.es/politica/suspenden-dispositivo-busqueda-localizar-cuatro-migrantes-tiraron-20261208112244-nt.html",
+      "publishedAt": "2026-12-08T10:22:57.000Z",
+      "readAt": "2026-12-08T16:20:24.733Z",
+      "kind": "news"
+    },
+    {
+      "id": "698bbb6f6355882f",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Salvamento Marítimo cierra la búsqueda de los cuatro inmigrantes desaparecidos el sábado en aguas de Gran Canaria",
+      "url": "https://www.europapress.es/islas-canarias/noticia-salvamento-maritimo-cierra-busqueda-cuatro-inmigrantes-desaparecidos-sabado-aguas-gran-canaria-20261208100803.html",
+      "publishedAt": "2026-12-08T09:08:03.000Z",
+      "readAt": "2026-12-08T16:20:24.733Z",
+      "kind": "news"
+    },
+    {
+      "id": "9ce94ae66e388685",
+      "route": "eu-policy",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Πλεύρης στο ΕΡΤnews: Πρέπει να έχουμε κόμβους επιστροφής μεταναστών εκτός Ευρώπης – Για πρώτη φορά  λειτουργεί η νόμιμη μετανάστευση",
+      "url": "https://www.ertnews.gr/eidiseis/ellada/pleyris-sto-ertnews-prepei-na-exoume-komvous-epistrofis-metanaston-ektos-eyropis-gia-proti-fora-leitourgei-i-nomimi-metanasteysi/",
+      "publishedAt": "2026-12-07T21:43:31.000Z",
+      "readAt": "2026-12-08T16:20:24.733Z",
+      "kind": "news"
+    },
+    {
+      "id": "bfff64ad815973fa",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "La ruta atlántica registra un 73% más de llegadas y roza los 30.000 migrantes en once meses",
+      "url": "https://www.canarias7.es/politica/ruta-atlantica-registra-llegadas-roza-30000-migrantes-20261208183807-nt.html",
+      "publishedAt": "2026-12-07T18:44:26.000Z",
+      "readAt": "2026-12-08T16:20:24.733Z",
+      "kind": "news"
+    },
+    {
+      "id": "f1374c5e0024c1db",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Two migrants die en route to the Canaries as many remain missing",
+      "url": "https://www.infomigrants.net/en/post/75151/two-migrants-die-en-route-to-the-canaries-as-many-remain-missing",
+      "publishedAt": "2026-12-07T18:41:16.000Z",
+      "readAt": "2026-12-08T16:20:24.733Z",
+      "kind": "news"
+    },
     {
       "id": "a660073f06c86802",
       "route": "channel",
