@@ -1,7 +1,18 @@
 {
-  "builtAt": "2026-12-09T11:27:19.749Z",
+  "builtAt": "2026-12-09T18:46:32.840Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "14357895bc2d3158",
+      "route": "eu-policy",
+      "outlet": "Euronews",
+      "lang": "en",
+      "headline": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe",
+      "url": "https://www.euronews.com/2026/12/09/lithuania-intercepts-truck-carrying-120-migrants-from-latvia-further-into-europe",
+      "publishedAt": "2026-12-09T18:44:21.000Z",
+      "readAt": "2026-12-09T18:46:32.840Z",
+      "kind": "news"
+    },
     {
       "id": "70c4134460a11bb2",
       "route": "atlantic",
@@ -359,7 +370,7 @@
       "route": "eu-policy",
       "outlet": "EUAA",
       "lang": "en",
-      "headline": "Ministry of the Interior requests clarification to EC on exclusion from EU Solidarity pool exemptions",
+      "headline": "Minister requests clarification on European Commission excluding Slovakia from EU solidarity pool exemptions",
       "url": "https://www.minv.sk/?tlacove-spravy-6&sprava=minister-vnutra-poziadal-eurokomisara-magnusa-brunnera-o-vysvetlenie-v-suvislosti-s-nezaradenim-slovenska-do-skupiny-statov-s-pravom-poziadat-o-vynatie-z-prispievania-do-fondu-migracnej-solidarity-eu",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "readAt": "2026-12-09T11:27:19.749Z",
@@ -1236,5 +1247,11 @@
     }
   ],
   "skippedByWordRule": 0,
-  "failed": []
+  "failed": [
+    {
+      "feed": "ERT News: https://www.ertnews.gr/?s=%CE%BC%CE%B5%CF%84%CE%B1%CE%BD%CE%B1%CF%83%CF%84&feed=rss2",
+      "reason": "timeout",
+      "at": "2026-12-09T18:46:32.840Z"
+    }
+  ]
 }
