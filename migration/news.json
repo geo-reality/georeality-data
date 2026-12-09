@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-08T16:20:24.733Z",
+  "builtAt": "2026-12-09T11:27:19.749Z",
   "windowDays": 30,
   "items": [
     {
@@ -234,6 +234,39 @@
       "kind": "news"
     },
     {
+      "id": "46a5fe4b963a1cd0",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Federal Council approves the new Eurodac Ordinance to implement EU Pact on Migration and Asylum",
+      "url": "https://www.admin.ch/fr/newnsb/XlIzw9fFVw38",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "readAt": "2026-12-09T11:27:19.749Z",
+      "kind": "policy"
+    },
+    {
+      "id": "63734771b2f2b5ea",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Swiss Refugee Council raises concerns about legislative reforms under Asylum Strategy 2027",
+      "url": "https://www.osar.ch/communique-de-presse/strategie-asile-ligne-rouge-franchie-avec-exclusion-procedure-asile",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "readAt": "2026-12-09T11:27:19.749Z",
+      "kind": "policy"
+    },
+    {
+      "id": "f97f1eb7823ae1dc",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Federal Council launches consultations on legislative amendments to accelerate procedures and improve integration",
+      "url": "https://www.admin.ch/fr/newnsb/cq2jPNX5-Uyy",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "readAt": "2026-12-09T11:27:19.749Z",
+      "kind": "policy"
+    },
+    {
       "id": "92f7af50b9150aa7",
       "route": "atlantic",
       "outlet": "Canarias7",
@@ -320,6 +353,17 @@
       "publishedAt": "2026-12-02T11:28:16.000Z",
       "readAt": "2026-12-03T04:40:33.456Z",
       "kind": "news"
+    },
+    {
+      "id": "65efbc9789164afc",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Ministry of the Interior requests clarification to EC on exclusion from EU Solidarity pool exemptions",
+      "url": "https://www.minv.sk/?tlacove-spravy-6&sprava=minister-vnutra-poziadal-eurokomisara-magnusa-brunnera-o-vysvetlenie-v-suvislosti-s-nezaradenim-slovenska-do-skupiny-statov-s-pravom-poziadat-o-vynatie-z-prispievania-do-fondu-migracnej-solidarity-eu",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "readAt": "2026-12-09T11:27:19.749Z",
+      "kind": "policy"
     },
     {
       "id": "d4a0641a3b4930e4",
@@ -1187,17 +1231,6 @@
       "headline": "Refugee Support Aegean publishes report with data on deportation and immigration detention",
       "url": "https://rsaegean.org/en/deportation-and-immigration-detention-statistics-in-greece-in-the-first-half-of-2026/",
       "publishedAt": "2026-11-10T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "01d492bfb9cd7c6e",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Finnish Immigration Service resumes processing of asylum applications submitted by beneficiaries of temporary protection",
-      "url": "https://migri.fi/-/tietoa-tilapaisen-suojelun-asiakkaiden-turvapaikkahakemuksista?languageId=en_US",
-      "publishedAt": "2026-11-09T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
     }

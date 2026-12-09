@@ -1,7 +1,7 @@
 {
  "week": "2026-11-30",
  "to": "2026-12-06",
- "builtAt": "2026-12-07T16:44:20.494Z",
+ "builtAt": "2026-12-09T11:27:29.008Z",
  "advice": [
   {
    "kind": "level",
@@ -38,13 +38,6 @@
      "note": "New information about demonstrations in Lebanon and updated information about regional tensions ('Warnings and insurance' page)",
      "ended": false,
      "url": "https://www.gov.uk/foreign-travel-advice/lebanon"
-    },
-    {
-     "iso2": "CN",
-     "at": "2026-12-02T12:39:29Z",
-     "note": "Updated information about visa requirements, including the extension of the visa free policy for entry to China up until the end of 2028 ('Entry requirements' page).",
-     "ended": false,
-     "url": "https://www.gov.uk/foreign-travel-advice/china"
     },
     {
      "iso2": "UA",
@@ -500,6 +493,13 @@
   {
    "kind": "entry",
    "items": [
+    {
+     "iso2": "CN",
+     "at": "2026-12-02T12:39:29Z",
+     "note": "Updated information about visa requirements, including the extension of the visa free policy for entry to China up until the end of 2028 ('Entry requirements' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/china"
+    },
     {
      "iso2": "RU",
      "at": "2026-11-30T16:14:50Z",
