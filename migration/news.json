@@ -1,7 +1,29 @@
 {
-  "builtAt": "2026-12-09T18:46:32.840Z",
+  "builtAt": "2026-12-10T20:40:02.410Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "3d290a4f5f98c1e6",
+      "route": "eu-policy",
+      "outlet": "ECRE",
+      "lang": "en",
+      "headline": "EU EXTERNAL PARTNERS: Council of Europe issues guidance on human rights safeguards in external migration co-operation ― EU and Egypt sign law enforcement training agreement ― Deportations from Libya ― Reports of extreme violence on Turkish borders",
+      "url": "https://ecre.org/eu-external-partners-council-of-europe-issues-guidance-on-human-rights-safeguards-in-external-migration-co-operation-%e2%80%95-eu-and-egypt-sign-law-enforcement-training-agreement-%e2%80%95-deportati/",
+      "publishedAt": "2026-12-10T16:41:17.000Z",
+      "readAt": "2026-12-10T20:40:02.410Z",
+      "kind": "policy"
+    },
+    {
+      "id": "a97b983698e85ab8",
+      "route": "channel",
+      "outlet": "BBC News",
+      "lang": "en",
+      "headline": "Man charged after two die in small boat crossing",
+      "url": "https://www.bbc.co.uk/news/articles/cwr7gx2190xvo",
+      "publishedAt": "2026-12-10T10:14:02.000Z",
+      "readAt": "2026-12-10T20:40:02.410Z",
+      "kind": "news"
+    },
     {
       "id": "14357895bc2d3158",
       "route": "eu-policy",
@@ -12,6 +34,17 @@
       "publishedAt": "2026-12-09T18:44:21.000Z",
       "readAt": "2026-12-09T18:46:32.840Z",
       "kind": "news"
+    },
+    {
+      "id": "eea39373587ef1e7",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Government approves the Action Plan for Integrated Border Management for 2027-2032",
+      "url": "https://www.minv.sk/?tlacove-spravy&sprava=vlada-schvalila-akcny-plan-na-posilnenie-ochrany-hranic-do-roku-2032",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "readAt": "2026-12-10T20:40:02.410Z",
+      "kind": "policy"
     },
     {
       "id": "70c4134460a11bb2",
@@ -1222,36 +1255,14 @@
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
-    },
-    {
-      "id": "0f423dedf534752a",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Migration Department launches new automated notification service for applications and residence documents",
-      "url": "https://www.gov.cy/en/migration/new-automated-notification-service-for-applications-and-residence-documents/",
-      "publishedAt": "2026-11-10T00:00:00.000Z",
-      "readAt": "2026-12-03T04:40:33.456Z",
-      "kind": "policy"
-    },
-    {
-      "id": "a774fcddf8ba38c7",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Refugee Support Aegean publishes report with data on deportation and immigration detention",
-      "url": "https://rsaegean.org/en/deportation-and-immigration-detention-statistics-in-greece-in-the-first-half-of-2026/",
-      "publishedAt": "2026-11-10T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
     }
   ],
-  "skippedByWordRule": 0,
+  "skippedByWordRule": 1,
   "failed": [
     {
       "feed": "ERT News: https://www.ertnews.gr/?s=%CE%BC%CE%B5%CF%84%CE%B1%CE%BD%CE%B1%CF%83%CF%84&feed=rss2",
       "reason": "timeout",
-      "at": "2026-12-09T18:46:32.840Z"
+      "at": "2026-12-10T20:40:02.410Z"
     }
   ]
 }
