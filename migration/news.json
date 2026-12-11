@@ -1,7 +1,62 @@
 {
-  "builtAt": "2026-12-10T20:40:02.410Z",
+  "builtAt": "2026-12-11T21:46:34.831Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "0605b197dda29e61",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Coalición Canaria afirma que en El Hierro hay unas mil personas que llegaron en cayuco a la isla",
+      "url": "https://www.canarias7.es/politica/coalicion-canaria-afirma-hierro-mil-personas-llegaron-20261211161720-nt.html",
+      "publishedAt": "2026-12-11T18:22:39.000Z",
+      "readAt": "2026-12-11T21:46:34.831Z",
+      "kind": "news"
+    },
+    {
+      "id": "75891a8f18353341",
+      "route": "atlantic",
+      "outlet": "Euronews",
+      "lang": "en",
+      "headline": "Spain back in EU migration spotlight as Canary Islands crossings hit record high",
+      "url": "https://www.euronews.com/2026/12/11/spain-back-in-eu-migration-spotlight-as-canary-islands-crossings-hit-record-high",
+      "publishedAt": "2026-12-11T14:58:50.000Z",
+      "readAt": "2026-12-11T21:46:34.831Z",
+      "kind": "news"
+    },
+    {
+      "id": "f2373c92e3ea646c",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Significant increase in migration through Canary Islands: Frontex",
+      "url": "https://www.infomigrants.net/en/post/75252/significant-increase-in-migration-through-canary-islands-frontex",
+      "publishedAt": "2026-12-11T12:56:41.000Z",
+      "readAt": "2026-12-11T21:46:34.831Z",
+      "kind": "news"
+    },
+    {
+      "id": "d51f63b296786447",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Ηράκλειο: Ξανάρχισαν οι αφίξεις μεταναστών – 94 άτομα εντοπίστηκαν στα νότια της Κρήτης",
+      "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/irakleio-ksanarxisan-oi-afikseis-metanaston-94-atoma-entopistikan-sta-notia-tis-kritis/",
+      "publishedAt": "2026-12-11T09:12:45.000Z",
+      "readAt": "2026-12-11T21:46:34.831Z",
+      "kind": "news"
+    },
+    {
+      "id": "72dc96cb8f098bb8",
+      "route": "eu-policy",
+      "outlet": "Frontex",
+      "lang": "en",
+      "headline": "Frontex: EU irregular crossings down 19%, but Canary Islands see record month",
+      "url": "https://www.frontex.europa.eu/media-centre/news/news-release/frontex-eu-irregular-crossings-down-19-but-canary-islands-see-record-month-HY6tGw",
+      "publishedAt": "2026-12-11T09:06:49.000Z",
+      "readAt": "2026-12-11T21:46:34.831Z",
+      "kind": "policy"
+    },
     {
       "id": "3d290a4f5f98c1e6",
       "route": "eu-policy",
@@ -22,6 +77,17 @@
       "url": "https://www.bbc.co.uk/news/articles/cwr7gx2190xvo",
       "publishedAt": "2026-12-10T10:14:02.000Z",
       "readAt": "2026-12-10T20:40:02.410Z",
+      "kind": "news"
+    },
+    {
+      "id": "aaf30ba23bdbd564",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Επαναλαμβανόμενες οι μετακινήσεις αιτούντων άσυλο από την Κρήτη στο Β. Αιγαίο – Να σταματήσουν οι μεταφορές ζητά η Περιφέρεια",
+      "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/voreio_aigaio/epanalamvanomenes-oi-metakiniseis-aitounton-asylo-apo-tin-kriti-sto-v-aigaio-na-stamatisoun-oi-metafores-zita-i-perifereia/",
+      "publishedAt": "2026-12-10T10:04:54.000Z",
+      "readAt": "2026-12-11T21:46:34.831Z",
       "kind": "news"
     },
     {
@@ -1244,25 +1310,8 @@
       "publishedAt": "2026-11-13T08:51:10.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
-    },
-    {
-      "id": "e7ca450e0bb108b7",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Federal Council adopts proposal to maintain travel flexibility for displaced persons from Ukraine",
-      "url": "https://www.admin.ch/fr/newnsb/Oq0CiNf6IUcX",
-      "publishedAt": "2026-11-11T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
     }
   ],
   "skippedByWordRule": 1,
-  "failed": [
-    {
-      "feed": "ERT News: https://www.ertnews.gr/?s=%CE%BC%CE%B5%CF%84%CE%B1%CE%BD%CE%B1%CF%83%CF%84&feed=rss2",
-      "reason": "timeout",
-      "at": "2026-12-10T20:40:02.410Z"
-    }
-  ]
+  "failed": []
 }
