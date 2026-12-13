@@ -1,7 +1,29 @@
 {
-  "builtAt": "2026-12-12T20:29:33.764Z",
+  "builtAt": "2026-12-13T19:47:26.308Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "256d8508a53e88b6",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Rescatados 73 migrantes en una neumática a 122 kilómetros de Lanzarote",
+      "url": "https://www.canarias7.es/politica/rescatados-migrantes-neumatica-122-kilometros-lanzarote-20261213125216-nt.html",
+      "publishedAt": "2026-12-13T16:35:07.000Z",
+      "readAt": "2026-12-13T19:47:26.308Z",
+      "kind": "news"
+    },
+    {
+      "id": "f74b4363e6d50f65",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Rescatadas 73 personas migrantes que viajaban a bordo de una neumática a 66 millas de la isla de Lanzarote",
+      "url": "https://www.europapress.es/islas-canarias/noticia-rescatadas-73-personas-migrantes-viajaban-bordo-neumatica-66-millas-isla-lanzarote-20261213124509.html",
+      "publishedAt": "2026-12-13T11:45:09.000Z",
+      "readAt": "2026-12-13T19:47:26.308Z",
+      "kind": "news"
+    },
     {
       "id": "4a99d411eb607456",
       "route": "western-med",
@@ -1321,17 +1343,6 @@
       "publishedAt": "2026-11-15T12:02:28.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "news"
-    },
-    {
-      "id": "a14ea14d6aeaa4f2",
-      "route": "eu-policy",
-      "outlet": "Frontex",
-      "lang": "en",
-      "headline": "Frontex: Irregular border crossings into the EU down 29% in the first ten months of 2026",
-      "url": "https://www.frontex.europa.eu/media-centre/news/news-release/frontex-irregular-border-crossings-into-the-eu-down-29-in-the-first-ten-months-of-2026-Yj3qp4",
-      "publishedAt": "2026-11-13T08:51:10.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
     }
   ],
   "skippedByWordRule": 1,
