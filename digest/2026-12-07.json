@@ -1,0 +1,169 @@
+{
+ "week": "2026-12-07",
+ "to": "2026-12-13",
+ "builtAt": "2026-12-14T22:02:28.337Z",
+ "advice": [
+  {
+   "kind": "security",
+   "items": [
+    {
+     "iso2": "GE",
+     "at": "2026-12-12T17:18:00Z",
+     "note": "Information added that the Georgian Parliament adopted a law banning surrogacy for foreign couples on 10 December (‘Safety and security’ page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/georgia"
+    },
+    {
+     "iso2": "RS",
+     "at": "2026-12-12T09:46:47Z",
+     "note": "Information about a large explosion in Barič, Obrenovac, on the morning of 12 December (‘Warnings and insurance’ page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/serbia"
+    }
+   ]
+  },
+  {
+   "kind": "weather",
+   "items": [
+    {
+     "iso2": "PY",
+     "at": "2026-12-10T13:01:18Z",
+     "note": "Updated information about a severe storm on 8 December ('Warnings and insurance' page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/paraguay"
+    },
+    {
+     "iso2": "PY",
+     "at": "2026-12-09T19:02:50Z",
+     "note": "Addition of information and advice following a severe storm on 8 November (Warnings and Insurance Page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/paraguay"
+    },
+    {
+     "iso2": "MV",
+     "at": "2026-12-09T13:45:55Z",
+     "note": "New information about Cyclone Kaani ('Warnings and insurance' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/maldives"
+    },
+    {
+     "iso2": "MV",
+     "at": "2026-12-08T16:23:53Z",
+     "note": "Addition of information about severe weather (‘Warnings and insurance’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/maldives"
+    }
+   ]
+  },
+  {
+   "kind": "unrest",
+   "items": [
+    {
+     "iso2": "LB",
+     "at": "2026-12-08T15:06:59Z",
+     "note": "New information about demonstrations in Lebanon impacting access to Beirut-Rafic Hariri International Airport ('Warnings and insurance' page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/lebanon"
+    },
+    {
+     "iso2": "GM",
+     "at": "2026-12-08T09:23:40Z",
+     "note": "Removal of information about presidential elections (‘Warnings and insurance’ page).",
+     "ended": true,
+     "url": "https://www.gov.uk/foreign-travel-advice/the-gambia"
+    },
+    {
+     "iso2": "ID",
+     "at": "2026-12-07T04:18:04Z",
+     "note": "Removal of update on protests and travel disruption in the Papua region (Warnings and insurance)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/indonesia"
+    }
+   ]
+  },
+  {
+   "kind": "entry",
+   "items": [
+    {
+     "iso2": "KR",
+     "at": "2026-12-09T10:33:38Z",
+     "note": "Updated information on K-ETA exemptions (‘Entry requirements’ page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/south-korea"
+    },
+    {
+     "iso2": "GH",
+     "at": "2026-12-08T13:33:52Z",
+     "note": "New information about electronic visa (e-visa) option ('Entry requirements' page).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/ghana"
+    }
+   ]
+  },
+  {
+   "kind": "review",
+   "items": [
+    {
+     "iso2": "NG",
+     "at": "2026-12-10T15:42:23Z",
+     "note": "This travel advice has been reviewed for accuracy with changes made throughout, including on Terrorism and Crime. Addition of information that the Ebola outbreak has been declared over (‘Safety and security’ and ‘Health’ pages).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/nigeria"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "items": [
+    {
+     "iso2": "VN",
+     "at": "2026-12-11T10:07:54Z",
+     "note": "Addition of information about disorderly behaviour ('Safety and Security' page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/vietnam"
+    },
+    {
+     "iso2": "YE",
+     "at": "2026-12-10T16:43:18Z",
+     "note": "New language to clarify that FCDO advice against all travel to Yemen includes Socotra Island (‘Warnings and insurance’ and 'Safety and security' pages).",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/yemen"
+    },
+    {
+     "iso2": "PK",
+     "at": "2026-12-10T10:41:07Z",
+     "note": "New information about increased security presence in Karachi (‘Warnings and Insurance’ page)",
+     "ended": false,
+     "url": "https://www.gov.uk/foreign-travel-advice/pakistan"
+    }
+   ]
+  }
+ ],
+ "hazards": [],
+ "entryAhead": [
+  {
+   "iso2": "BY",
+   "date": "2026-12-31",
+   "text": "The Belarusian authorities have announced that until 31 December 2026 all British nationals (except those entering on a diplomatic or official passport) can enter Belarus for up to 30 days without a visa, limited to a total of 90 days per calendar year.",
+   "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements"
+  },
+  {
+   "iso2": "CN",
+   "date": "2026-12-31",
+   "text": "Until 31 December 2026, you can enter China visa free for stays of up to 30 days for business, tourism, family or friend visits or transit.",
+   "url": "https://www.gov.uk/foreign-travel-advice/china/entry-requirements"
+  },
+  {
+   "iso2": "MN",
+   "date": "2026-12-31",
+   "text": "You can visit Mongolia for tourism purposes for up to 30 days without a visa until 31 December 2026.",
+   "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements"
+  },
+  {
+   "iso2": "UA",
+   "date": "2027-01-30",
+   "text": "Ukraine has confirmed that this policy will continue to apply to British citizens until 30 January 2027.",
+   "url": "https://www.gov.uk/foreign-travel-advice/ukraine/entry-requirements"
+  }
+ ]
+}

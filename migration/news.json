@@ -1,7 +1,51 @@
 {
-  "builtAt": "2026-12-13T19:47:26.308Z",
+  "builtAt": "2026-12-14T22:02:22.358Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "cb5da22c4fab4e95",
+      "route": "western-med",
+      "outlet": "El Faro de Ceuta",
+      "lang": "es",
+      "headline": "La Policía desaloja a inmigrantes del viejo hospital de Cruz Roja",
+      "url": "https://elfarodeceuta.es/actualidad/frontera-inmigracion/policia-desaloja-inmigrantes-viejo-hospital-cruz-roja/",
+      "publishedAt": "2026-12-14T17:50:10.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "news"
+    },
+    {
+      "id": "9c6bd4bde6e27bf3",
+      "route": "western-med",
+      "outlet": "El Faro de Ceuta",
+      "lang": "es",
+      "headline": "Despliegue de la Guardia Civil en el Recinto para interceptar inmigrantes",
+      "url": "https://elfarodeceuta.es/actualidad/frontera-inmigracion/despliegue-guardia-civil-recinto-interceptar-inmigrantes/",
+      "publishedAt": "2026-12-14T15:20:46.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "news"
+    },
+    {
+      "id": "517d50d773d22f01",
+      "route": "western-med",
+      "outlet": "El Faro de Ceuta",
+      "lang": "es",
+      "headline": "El campamento de inmigrantes de Los Rosales cierra: retornos a Marruecos y fugas",
+      "url": "https://elfarodeceuta.es/actualidad/frontera-inmigracion/campamento-inmigrantes-rosales-cierra-retornos-marruecos-fugas/",
+      "publishedAt": "2026-12-14T13:33:39.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "news"
+    },
+    {
+      "id": "2e2de8589aa7bdcd",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "El Gobierno de Canarias desactiva la emergencia sanitaria en El Hierro por la llegada masiva de inmigrantes",
+      "url": "https://www.europapress.es/islas-canarias/noticia-gobierno-canarias-desactiva-emergencia-sanitaria-hierro-llegada-masiva-inmigrantes-20261214132939.html",
+      "publishedAt": "2026-12-14T12:29:39.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "news"
+    },
     {
       "id": "256d8508a53e88b6",
       "route": "atlantic",
@@ -102,6 +146,39 @@
       "kind": "policy"
     },
     {
+      "id": "55ce5d2cdc763fd5",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Malta adopts law operationalising the Pact",
+      "url": "https://legislation.mt/eli/ln/2026/350/eng/portalpdf",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "policy"
+    },
+    {
+      "id": "736f883038cce458",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Launch of national award for companies fostering the integration of refugees into the labour market",
+      "url": "https://www.immigration.interieur.gouv.fr/actualites/actualites/prix-national-pour-lintegration-professionnelle-des-refugies-0",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "policy"
+    },
+    {
+      "id": "89b5a194cca75c3d",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "BAMF's language and dialect recognition system found to be strong and reliable in external study",
+      "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Digitalisierung/dias-abschlussbericht.html",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "policy"
+    },
+    {
       "id": "3d290a4f5f98c1e6",
       "route": "eu-policy",
       "outlet": "ECRE",
@@ -133,6 +210,17 @@
       "publishedAt": "2026-12-10T10:04:54.000Z",
       "readAt": "2026-12-11T21:46:34.831Z",
       "kind": "news"
+    },
+    {
+      "id": "e9cfb095648a8820",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "European Commission adopts revised guidelines on temporary protection for displaced persons from Ukraine",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-adopts-revised-guidelines-temporary-protection-displaced-persons-ukraine-2026-12-10_en",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "policy"
     },
     {
       "id": "14357895bc2d3158",
@@ -573,6 +661,17 @@
       "publishedAt": "2026-12-01T07:01:22.000Z",
       "readAt": "2026-12-01T23:31:44.296Z",
       "kind": "news"
+    },
+    {
+      "id": "aad2425632f3b428",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "Council of Europe Commissioner urges stronger human rights protections for asylum seekers and migrants",
+      "url": "https://www.coe.int/en/web/migration-and-refugees/-/malta-council-of-europe-commissioner-calls-for-action-to-strengthen-human-rights-protections-protect-the-rights-of-asylum-seekers-and-migrants-and-enhance-media-freedom",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "policy"
     },
     {
       "id": "b44f9c0dfb3fb85c",
@@ -1288,6 +1387,17 @@
       "publishedAt": "2026-11-16T11:14:57.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "news"
+    },
+    {
+      "id": "7415175f5c5aace4",
+      "route": "eu-policy",
+      "outlet": "EUAA",
+      "lang": "en",
+      "headline": "IND resumes case processing of Iranian applicants",
+      "url": "https://ind.nl/nl/nieuws/ind-hervat-behandeling-asielaanvragen-iran",
+      "publishedAt": "2026-11-16T00:00:00.000Z",
+      "readAt": "2026-12-14T22:02:22.358Z",
+      "kind": "policy"
     },
     {
       "id": "a03defa822b36ce4",
