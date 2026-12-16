@@ -1,7 +1,18 @@
 {
-  "builtAt": "2026-12-16T00:58:37.024Z",
+  "builtAt": "2026-12-16T15:52:33.348Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "1c76773715ef24fa",
+      "route": "atlantic",
+      "outlet": "Canarias7",
+      "lang": "es",
+      "headline": "Salvamento Marítimo rescata a 320 migrantes en Canarias en tres operaciones en El Hierro y Lanzarote",
+      "url": "https://www.canarias7.es/politica/salvamento-maritimo-rescata-320-migrantes-canarias-tres-20261216095919-nt.html",
+      "publishedAt": "2026-12-16T08:59:19.000Z",
+      "readAt": "2026-12-16T15:52:33.348Z",
+      "kind": "news"
+    },
     {
       "id": "917a30c193fd1296",
       "route": "eu-policy",
@@ -1409,28 +1420,6 @@
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
-    },
-    {
-      "id": "549f7f6e57e63d26",
-      "route": "eu-policy",
-      "outlet": "ERT News",
-      "lang": "el",
-      "headline": "Ρουάντα: Η χώρα που θα φιλοξενήσει το πρώτο Κέντρο Επιστροφής Μεταναστών",
-      "url": "https://www.ertnews.gr/eidiseis/rouanta-i-xora-pou-tha-filoksenisei-to-proto-kentro-epistrofis-metanaston/",
-      "publishedAt": "2026-11-16T15:46:43.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "news"
-    },
-    {
-      "id": "970dad8cd1320640",
-      "route": "eu-policy",
-      "outlet": "ERT News",
-      "lang": "el",
-      "headline": "«Return Hubs»: Ανακοινώνεται παρουσία του Θάνου Πλεύρη η πρώτη χώρα εκτός ΕΕ που θα φιλοξενήσει κέντρο υποδοχής μεταναστών",
-      "url": "https://www.ertnews.gr/eidiseis/return-hubs-anakoinonetai-parousia-tou-thanou-pleyri-i-proti-xora-ektos-ee-pou-tha-filoksenisei-kentro-ypodoxis-metanaston/",
-      "publishedAt": "2026-11-16T11:14:57.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "news"
     }
   ],
   "skippedByWordRule": 1,
