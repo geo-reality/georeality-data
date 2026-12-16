@@ -1,7 +1,51 @@
 {
-  "builtAt": "2026-12-14T22:02:22.358Z",
+  "builtAt": "2026-12-16T00:58:37.024Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "917a30c193fd1296",
+      "route": "eu-policy",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Bangladesh-EU migration ties face test over returns and possible visa restrictions",
+      "url": "https://www.infomigrants.net/en/post/75297/bangladesheu-migration-ties-face-test-over-returns-and-possible-visa-restrictions",
+      "publishedAt": "2026-12-15T17:07:04.000Z",
+      "readAt": "2026-12-16T00:58:37.024Z",
+      "kind": "news"
+    },
+    {
+      "id": "472004995b3e416d",
+      "route": "atlantic",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "Spain rescues more than 100 migrants off Lanzarote",
+      "url": "https://www.infomigrants.net/en/post/75290/spain-rescues-more-than-100-migrants-off-lanzarote",
+      "publishedAt": "2026-12-15T14:56:02.000Z",
+      "readAt": "2026-12-16T00:58:37.024Z",
+      "kind": "news"
+    },
+    {
+      "id": "f978c73181d3c1b9",
+      "route": "western-med",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Ceuta desmantela 50 pisos patera y registra un 300% más de incidencias de seguridad",
+      "url": "https://www.europapress.es/nacional/noticia-ceuta-desmantela-50-pisos-patera-registra-300-mas-incidencias-seguridad-20261215150415.html",
+      "publishedAt": "2026-12-15T14:04:15.000Z",
+      "readAt": "2026-12-16T00:58:37.024Z",
+      "kind": "news"
+    },
+    {
+      "id": "50f652e93e3907bb",
+      "route": "atlantic",
+      "outlet": "Europa Press",
+      "lang": "es",
+      "headline": "Rescatan dos pateras con 129 migrantes en aguas próximas a Canarias",
+      "url": "https://www.europapress.es/islas-canarias/noticia-rescatan-dos-pateras-129-migrantes-aguas-proximas-canarias-20261215093315.html",
+      "publishedAt": "2026-12-15T08:33:15.000Z",
+      "readAt": "2026-12-16T00:58:37.024Z",
+      "kind": "news"
+    },
     {
       "id": "cb5da22c4fab4e95",
       "route": "western-med",
@@ -161,7 +205,7 @@
       "route": "eu-policy",
       "outlet": "EUAA",
       "lang": "en",
-      "headline": "Launch of national award for companies fostering the integration of refugees into the labour market",
+      "headline": "Ministry launches national award for companies fostering the integration of refugees into the labour market",
       "url": "https://www.immigration.interieur.gouv.fr/actualites/actualites/prix-national-pour-lintegration-professionnelle-des-refugies-0",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "readAt": "2026-12-14T22:02:22.358Z",
@@ -1385,72 +1429,6 @@
       "headline": "«Return Hubs»: Ανακοινώνεται παρουσία του Θάνου Πλεύρη η πρώτη χώρα εκτός ΕΕ που θα φιλοξενήσει κέντρο υποδοχής μεταναστών",
       "url": "https://www.ertnews.gr/eidiseis/return-hubs-anakoinonetai-parousia-tou-thanou-pleyri-i-proti-xora-ektos-ee-pou-tha-filoksenisei-kentro-ypodoxis-metanaston/",
       "publishedAt": "2026-11-16T11:14:57.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "news"
-    },
-    {
-      "id": "7415175f5c5aace4",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "IND resumes case processing of Iranian applicants",
-      "url": "https://ind.nl/nl/nieuws/ind-hervat-behandeling-asielaanvragen-iran",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "readAt": "2026-12-14T22:02:22.358Z",
-      "kind": "policy"
-    },
-    {
-      "id": "a03defa822b36ce4",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Austria and Rwanda hold bilateral negotiations on return hubs in Rwanda",
-      "url": "https://www.bmi.gv.at/news487b.html?id=384a374b664246516545303d",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "readAt": "2026-11-27T14:46:13.731Z",
-      "kind": "policy"
-    },
-    {
-      "id": "d7cd0fa3c7ecebf4",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "FIS screens 20,000 beneficiaries of international protection who have committed serious crimes to withdraw their status",
-      "url": "https://migri.fi/-/kansainvalinen-suojeluasema-voidaan-poistaa-torkeisiin-rikoksiin-tuomituilta",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "readAt": "2026-11-26T14:46:38.497Z",
-      "kind": "policy"
-    },
-    {
-      "id": "f82f523bddab452d",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Denmark and four EU Member States announce cooperation with Rwanda on return centre",
-      "url": "https://uim.dk/nyhedsarkiv/2026/november/danmark-og-fire-andre-eu-lande-annoncerer-samarbejde-med-rwanda-om-udrejsecenter/",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "a3ec1198c2f2aee1",
-      "route": "atlantic",
-      "outlet": "ERT News",
-      "lang": "el",
-      "headline": "Ισπανία: Σχεδόν 1.500 μετανάστες έφτασαν στα Κανάρια Νησιά σε μια μέρα",
-      "url": "https://www.ertnews.gr/eidiseis/ispania-sxedon-1-500-metanastes-eftasan-sta-kanaria-nisia-se-mia-mera/",
-      "publishedAt": "2026-11-15T20:57:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "news"
-    },
-    {
-      "id": "b314ee43349abb9d",
-      "route": "eu-policy",
-      "outlet": "ERT News",
-      "lang": "el",
-      "headline": "Ευρωπαϊκός κόμβος επιστροφής μεταναστών: Τη Δευτέρα οι ανακοινώσεις  στη Βιέννη, παρουσία του Θ. Πλεύρη",
-      "url": "https://www.ertnews.gr/eidiseis/diethni/eyropaikos-komvos-epistrofis-metanaston-ti-deytera-oi-anakoinoseis-sti-vienni-parousia-tou-th-pleyri/",
-      "publishedAt": "2026-11-15T12:02:28.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "news"
     }
