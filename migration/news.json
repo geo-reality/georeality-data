@@ -1,7 +1,40 @@
 {
-  "builtAt": "2026-12-16T15:52:33.348Z",
+  "builtAt": "2026-12-17T11:29:24.730Z",
   "windowDays": 30,
   "items": [
+    {
+      "id": "3173a04e96f773fd",
+      "route": "eastern-med",
+      "outlet": "InfoMigrants",
+      "lang": "en",
+      "headline": "'I'm out of prison, but I'm still a prisoner': Testimony of a Sudanese man convicted in Crete for steering a migrant boat",
+      "url": "https://www.infomigrants.net/en/post/75101/im-out-of-prison-but-im-still-a-prisoner-testimony-of-a-sudanese-man-convicted-in-crete-for-steering-a-migrant-boat",
+      "publishedAt": "2026-12-17T10:10:44.000Z",
+      "readAt": "2026-12-17T11:29:24.730Z",
+      "kind": "news"
+    },
+    {
+      "id": "84983efd9fe0c58e",
+      "route": "eastern-med",
+      "outlet": "ERT News",
+      "lang": "el",
+      "headline": "Σάμος: Εντοπισμός 22 μεταναστών στο ακρωτήρι «Γάτος» – Συνελήφθη 38χρονος ως διακινητής",
+      "url": "https://www.ertnews.gr/eidiseis/samos-entopismos-22-metanaston-sto-akrotiri-gatos-synelifthi-38xronos-os-diakinitis/",
+      "publishedAt": "2026-12-17T08:36:58.000Z",
+      "readAt": "2026-12-17T11:29:24.730Z",
+      "kind": "news"
+    },
+    {
+      "id": "346291ce956f642a",
+      "route": "western-med",
+      "outlet": "El Faro de Ceuta",
+      "lang": "es",
+      "headline": "Aumentan los asentamientos clandestinos de inmigrantes en barrios y coches patera",
+      "url": "https://elfarodeceuta.es/actualidad/frontera-inmigracion/aumentan-asentamientos-clandestinos-inmigrantes-barrios-coches-patera/",
+      "publishedAt": "2026-12-16T21:10:02.000Z",
+      "readAt": "2026-12-17T11:29:24.730Z",
+      "kind": "news"
+    },
     {
       "id": "1c76773715ef24fa",
       "route": "atlantic",
@@ -1396,28 +1429,6 @@
       "headline": "ECtHR issues interim measures with regard to access to procedure in Attica",
       "url": "https://rsaegean.org/en/ecthr-interim-measures-asylum-attica/",
       "publishedAt": "2026-11-18T00:00:00.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "policy"
-    },
-    {
-      "id": "c86a5b9928fcc545",
-      "route": "eu-policy",
-      "outlet": "ERT News",
-      "lang": "el",
-      "headline": "Διεθνής Οργανισμός Μετανάστευσης: Στήριξη στη Ρουάντα για τον κόμβο επιστροφής μεταναστών",
-      "url": "https://www.ertnews.gr/eidiseis/diethni/diethnis-organismos-metanasteysis-stiriksi-sti-rouanta-gia-ton-komvo-epistrofis-metanaston/",
-      "publishedAt": "2026-11-17T08:55:10.000Z",
-      "readAt": "2026-11-25T02:13:19.208Z",
-      "kind": "news"
-    },
-    {
-      "id": "cf7e25ff64c5d5ea",
-      "route": "eu-policy",
-      "outlet": "EUAA",
-      "lang": "en",
-      "headline": "Government extends restrictions to apply for asylum at the Polish-Belarusian border until January 2027",
-      "url": "https://www.gov.pl/web/udsc/ograniczenie-prawa-do-zlozenia-wniosku-o-ochrone-miedzynarodowa",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
       "readAt": "2026-11-25T02:13:19.208Z",
       "kind": "policy"
     }
